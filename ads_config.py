@@ -1,5 +1,27 @@
-TOP_BANNER = "<!-- Top Ad Slot - Côté Sport Optimizer -->\n<div style='text-align: center; margin: 20px 0;'>\n    <ins class='adsbygoogle'\n         style='display:block; width:728px; height:90px'\n         data-ad-client='ca-pub-XXXXXXXXXXXXXXXX'\n         data-ad-slot='XXXXXXXXXX'></ins>\n    <script>\n        (adsbygoogle = window.adsbygoogle || []).push({});\n    </script>\n</div>\n<!-- End Top Ad Slot -->"
+TOP_BANNER = """
+<div style="display:flex; justify-content:center; align-items:center; width:100%;">
+  <script>
+    atOptions = {
+      'key' : '75529ba9bc2aef2b489a56a2f95376c4',
+      'format' : 'iframe',
+      'height' : 250,
+      'width' : 300,
+      'params' : {}
+    };
+  </script>
+  <script data-cfasync="false" src="https://czernik.org/22/75529ba9bc2aef2b489a56a2f95376c4"></script>
+</div>
+"""
 
-TICKET_RESULT_BANNER = "<!-- Ticket Result Ad Slot -->\n<div style='text-align: center; margin: 30px 0;'>\n    <ins class='adsbygoogle'\n         style='display:block; width:728px; height:90px'\n         data-ad-client='ca-pub-XXXXXXXXXXXXXXXX'\n         data-ad-slot='XXXXXXXXXX'></ins>\n    <script>\n        (adsbygoogle = window.adsbygoogle || []).push({});\n    </script>\n</div>\n<!-- End Ticket Result Ad Slot -->"
+TICKET_RESULT_BANNER = """
+<div style="display:flex; justify-content:center; align-items:center; width:100%;">
+  <script async fetchpriority="high" data-cfasync="false" src="https://czernik.org/21/285c754cb7c6191c153f529fb6844eb4"></script>
+  <div id="container-285c754cb7c6191c153f529fb6844eb4"></div>
+</div>
+"""
 
-SIDEBAR_NATIVE = "<!-- Sidebar Native Ad Slot -->\n<div style='background: #f5f5f5; padding: 15px; border-radius: 8; margin: 10px 0;'>\n    <ins class='adsbygoogle'\n         style='display:block; width:160px; height=600'\n         data-ad-client='ca-pub-XXXXXXXXXXXXXXXX'\n         data-ad-slot='XXXXXXXXXX'></ins>\n    <script>\n        (adsbygoogle = window.adsbygoogle || []).push({});\n    </script>\n    <div style='font-size: 10px; color: #666; text-align: center; margin-top: 10px;'>\n        Annonces\n    </div>\n</div>\n<!-- End Sidebar Native Ad Slot -->"
+SIDEBAR_NATIVE = """
+<div style="width:100%; overflow:hidden;">
+  <script data-cfasync="false" src="https://czernik.org/14/a9d14e75639e5915968d3f4fc6427cf2"></script>
+</div>
+"""
