@@ -1,0 +1,1456 @@
+[
+  {
+    "id": 1,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 197.81,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "16:00",
+        "Compétition": "Europe & World",
+        "Match": "Goztepe S.K. - Trabzonspor",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Goztepe S.K. (#10) vs Trabzonspor (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "17:30",
+        "Compétition": "Europe & World",
+        "Match": "Lecce - Atalanta",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lecce (#10) vs Atalanta (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "OB Odense - FC Nordsjaelland",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: OB Odense (#10) vs FC Nordsjaelland (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Lillestrom - HamKam",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lillestrom (#10) vs HamKam (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 5,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Korona Kielce - Cracovia",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Korona Kielce (#10) vs Cracovia (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 6,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 7,
+        "Time": "19:30",
+        "Compétition": "Europe & World",
+        "Match": "Catanzaro - Avellino",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Catanzaro (#10) vs Avellino (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 8,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 195.81,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Carshalton Athletic - AFC Whyteleafe",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Carshalton Athletic (#10) vs AFC Whyteleafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Casa Pia AC - Braga",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Casa Pia AC (#10) vs Braga (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 5,
+        "Time": "16:00",
+        "Compétition": "Europe & World",
+        "Match": "Goztepe S.K. - Trabzonspor",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Goztepe S.K. (#10) vs Trabzonspor (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 6,
+        "Time": "17:30",
+        "Compétition": "Europe & World",
+        "Match": "Lecce - Atalanta",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lecce (#10) vs Atalanta (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 7,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "OB Odense - FC Nordsjaelland",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: OB Odense (#10) vs FC Nordsjaelland (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 8,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Lillestrom - HamKam",
+        "Market": "GG",
+        "Odd": 1.78,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lillestrom (#10) vs HamKam (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 202.64,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Korona Kielce - Cracovia",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Korona Kielce (#10) vs Cracovia (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "19:30",
+        "Compétition": "Europe & World",
+        "Match": "Catanzaro - Avellino",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Catanzaro (#10) vs Avellino (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "GG",
+        "Odd": 1.78,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 5,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Carshalton Athletic - AFC Whyteleafe",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Carshalton Athletic (#10) vs AFC Whyteleafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 6,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "+2.5",
+        "Odd": 1.72,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 7,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 8,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Casa Pia AC - Braga",
+        "Market": "GG",
+        "Odd": 1.78,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Casa Pia AC (#10) vs Braga (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 174.13,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "16:00",
+        "Compétition": "Europe & World",
+        "Match": "Goztepe S.K. - Trabzonspor",
+        "Market": "GG",
+        "Odd": 1.78,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Goztepe S.K. (#10) vs Trabzonspor (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "17:30",
+        "Compétition": "Europe & World",
+        "Match": "Lecce - Atalanta",
+        "Market": "GG",
+        "Odd": 1.78,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lecce (#10) vs Atalanta (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "OB Odense - FC Nordsjaelland",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: OB Odense (#10) vs FC Nordsjaelland (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Lillestrom - HamKam",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lillestrom (#10) vs HamKam (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 5,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Korona Kielce - Cracovia",
+        "Market": "GG",
+        "Odd": 1.78,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Korona Kielce (#10) vs Cracovia (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 6,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 7,
+        "Time": "19:30",
+        "Compétition": "Europe & World",
+        "Match": "Catanzaro - Avellino",
+        "Market": "GG",
+        "Odd": 1.78,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Catanzaro (#10) vs Avellino (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 8,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 326.91,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "16:00",
+        "Compétition": "Europe & World",
+        "Match": "Goztepe S.K. - Trabzonspor",
+        "Market": "1 HT",
+        "Odd": 2.55,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Goztepe S.K. (#10) vs Trabzonspor (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "17:30",
+        "Compétition": "Europe & World",
+        "Match": "Lecce - Atalanta",
+        "Market": "1 HT",
+        "Odd": 2.55,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lecce (#10) vs Atalanta (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "OB Odense - FC Nordsjaelland",
+        "Market": "+3.5",
+        "Odd": 2.8,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: OB Odense (#10) vs FC Nordsjaelland (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Lillestrom - HamKam",
+        "Market": "2 HT",
+        "Odd": 2.85,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lillestrom (#10) vs HamKam (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 5,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Korona Kielce - Cracovia",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Korona Kielce (#10) vs Cracovia (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 326.91,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "1 HT",
+        "Odd": 2.55,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:30",
+        "Compétition": "Europe & World",
+        "Match": "Catanzaro - Avellino",
+        "Market": "1 HT",
+        "Odd": 2.55,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Catanzaro (#10) vs Avellino (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "+3.5",
+        "Odd": 2.8,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Carshalton Athletic - AFC Whyteleafe",
+        "Market": "2 HT",
+        "Odd": 2.85,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Carshalton Athletic (#10) vs AFC Whyteleafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 5,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 326.91,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "1 HT",
+        "Odd": 2.55,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Casa Pia AC - Braga",
+        "Market": "1 HT",
+        "Odd": 2.55,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Casa Pia AC (#10) vs Braga (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "16:00",
+        "Compétition": "Europe & World",
+        "Match": "Goztepe S.K. - Trabzonspor",
+        "Market": "+3.5",
+        "Odd": 2.8,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Goztepe S.K. (#10) vs Trabzonspor (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "17:30",
+        "Compétition": "Europe & World",
+        "Match": "Lecce - Atalanta",
+        "Market": "2 HT",
+        "Odd": 2.85,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lecce (#10) vs Atalanta (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 5,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "OB Odense - FC Nordsjaelland",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: OB Odense (#10) vs FC Nordsjaelland (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 326.91,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Lillestrom - HamKam",
+        "Market": "1 HT",
+        "Odd": 2.55,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lillestrom (#10) vs HamKam (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Korona Kielce - Cracovia",
+        "Market": "1 HT",
+        "Odd": 2.55,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Korona Kielce (#10) vs Cracovia (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "+3.5",
+        "Odd": 2.8,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "19:30",
+        "Compétition": "Europe & World",
+        "Match": "Catanzaro - Avellino",
+        "Market": "2 HT",
+        "Odd": 2.85,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Catanzaro (#10) vs Avellino (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 5,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 12.6,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 13.42,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 15.18,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 18.13,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 89.08,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "X",
+        "Odd": 3.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "X",
+        "Odd": 3.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 13.01,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 14.27,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 16.59,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "X2",
+        "Odd": 1.38,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 86.28,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "X",
+        "Odd": 3.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "X",
+        "Odd": 3.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "1X HT",
+        "Odd": 1.24,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "1X HT",
+        "Odd": 1.24,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 12.21,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "1X HT",
+        "Odd": 1.24,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "1X HT",
+        "Odd": 1.24,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 13.01,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 14.27,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "+1.5",
+        "Odd": 1.28,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "1X",
+        "Odd": 1.32,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 181.69,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "17:30",
+        "Compétition": "Europe & World",
+        "Match": "Lecce - Atalanta",
+        "Market": "+10.5 Corners",
+        "Odd": 2.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lecce (#10) vs Atalanta (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "OB Odense - FC Nordsjaelland",
+        "Market": "+10.5 Corners",
+        "Odd": 2.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: OB Odense (#10) vs FC Nordsjaelland (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Lillestrom - HamKam",
+        "Market": "+10.5 Corners",
+        "Odd": 2.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lillestrom (#10) vs HamKam (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Korona Kielce - Cracovia",
+        "Market": "+3.5",
+        "Odd": 2.8,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Korona Kielce (#10) vs Cracovia (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 181.69,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "+10.5 Corners",
+        "Odd": 2.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "19:30",
+        "Compétition": "Europe & World",
+        "Match": "Catanzaro - Avellino",
+        "Market": "+10.5 Corners",
+        "Odd": 2.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Catanzaro (#10) vs Avellino (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Cagliari - AC Milan",
+        "Market": "+10.5 Corners",
+        "Odd": 2.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Cagliari (#10) vs AC Milan (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "19:45",
+        "Compétition": "Europe & World",
+        "Match": "Carshalton Athletic - AFC Whyteleafe",
+        "Market": "+3.5",
+        "Odd": 2.8,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Carshalton Athletic (#10) vs AFC Whyteleafe (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 181.69,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "20:00",
+        "Compétition": "Europe & World",
+        "Match": "Espanyol - Getafe",
+        "Market": "+10.5 Corners",
+        "Odd": 2.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Espanyol (#10) vs Getafe (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Benfica - FC Famalicao",
+        "Market": "+10.5 Corners",
+        "Odd": 2.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Benfica (#10) vs FC Famalicao (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "20:15",
+        "Compétition": "Europe & World",
+        "Match": "Casa Pia AC - Braga",
+        "Market": "+10.5 Corners",
+        "Odd": 2.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Casa Pia AC (#10) vs Braga (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "17:30",
+        "Compétition": "Europe & World",
+        "Match": "Lecce - Atalanta",
+        "Market": "+3.5",
+        "Odd": 2.8,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lecce (#10) vs Atalanta (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 170.42,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "OB Odense - FC Nordsjaelland",
+        "Market": "+3.5",
+        "Odd": 2.8,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: OB Odense (#10) vs FC Nordsjaelland (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Lillestrom - HamKam",
+        "Market": "+3.5",
+        "Odd": 2.8,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lillestrom (#10) vs HamKam (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Korona Kielce - Cracovia",
+        "Market": "+10.5 Corners",
+        "Odd": 2.35,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Korona Kielce (#10) vs Cracovia (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 4,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Besiktas - Galatasaray",
+        "Market": "+9.5 Corners",
+        "Odd": 1.85,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Besiktas (#10) vs Galatasaray (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "date": "2026-11-30",
+    "stake": 5.0,
+    "win": 10.0,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "OB Odense - FC Nordsjaelland",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: OB Odense (#10) vs FC Nordsjaelland (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 2,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Lillestrom - HamKam",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Lillestrom (#10) vs HamKam (#10) | Buts/m: 2.2"
+      },
+      {
+        "#": 3,
+        "Time": "18:00",
+        "Compétition": "Europe & World",
+        "Match": "Korona Kielce - Cracovia",
+        "Market": "12",
+        "Odd": 1.26,
+        "Conf%": 73,
+        "🧠 Analyse IA": "Forme: Korona Kielce (#10) vs Cracovia (#10) | Buts/m: 2.2"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "date": "2026-12-14",
+    "stake": 5.0,
+    "win": 10.3,
+    "status": "PENDING",
+    "rows": [
+      {
+        "#": 1,
+        "Time": "18:45",
+        "Compétition": "Serie A",
+        "Match": "AC Milan vs Fiorentina",
+        "Market": "+1.5",
+        "Odd": 1.23,
+        "Conf%": 88,
+        "🧠 Analyse IA": "Forme récente favorable | Moy. buts: 2.4"
+      },
+      {
+        "#": 2,
+        "Time": "18:00",
+        "Compétition": "Bundesliga",
+        "Match": "VfB Stuttgart vs Eintracht Frankfurt",
+        "Market": "12",
+        "Odd": 1.34,
+        "Conf%": 88,
+        "🧠 Analyse IA": "Forme récente favorable | Moy. buts: 2.4"
+      },
+      {
+        "#": 3,
+        "Time": "18:45",
+        "Compétition": "Bundesliga",
+        "Match": "Bayer Leverkusen vs Bayern Munich",
+        "Market": "12",
+        "Odd": 1.25,
+        "Conf%": 86,
+        "🧠 Analyse IA": "Forme récente favorable | Moy. buts: 2.8"
+      }
+    ]
+  }
+]

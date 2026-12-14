@@ -1,0 +1,5 @@
+# Optional dependencies for historical model training (not required to run the UI)
+scikit-learn>=1.4
+lightgbm>=4.0
+catboost>=1.2
+numpy>=1.24
